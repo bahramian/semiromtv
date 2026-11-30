@@ -18,7 +18,7 @@
 
   <div class="video-container">
     <iframe
-      src="https://www.youtube.com/embed/pCgJLmHGgqo"
+      src="https://www.youtube.com/embed/lnmjFZhpcjE"
       title="Semirom TV – Sendung 2"
       allow="autoplay; encrypted-media; picture-in-picture"
       allowfullscreen>
