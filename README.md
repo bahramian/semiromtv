@@ -1,20 +1,7 @@
 # semiromtv
 
 <section class="live-section">
-  <h1>SEMIROM TV – LIVE</h1>
-  
-  <div class="video-container">
-    <iframe
-      src="https://www.youtube.com/embed/bvwFcTMyobY" 
-      title="Semirom TV Live"
-      allow="autoplay; encrypted-media; picture-in-picture"
-      allowfullscreen>
-    </iframe>
-  </div>
-</section>
-
-<section class="live-section">
-  <h1>SEMIROM TV – SENDUNG 2</h1>
+  <h1>SEMIROM TV – عشق را در پستوی  خانه نهان باید کرد</h1>
 
   <div class="video-container">
     <iframe
